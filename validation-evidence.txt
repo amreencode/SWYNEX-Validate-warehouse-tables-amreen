@@ -1,0 +1,34 @@
+
+SWYNEX TECHNOLOGIES - TASK 03
+VALIDATE WAREHOUSE TABLES
+
+AUTHOR: Mathiha Amreen MU
+ID: SWX-2026-006581
+
+1. WAREHOUSE VALIDATION
+Total records: 161
+Total amount: 84053
+Duplicate event IDs: 0
+Duplicate order IDs: 0
+Missing values: 0
+
+2. INCREMENTAL REPLAY TEST
+Records before replay: 161
+Records after replay: 161
+Amount before replay: 84053
+Amount after replay: 84053
+Duplicate event IDs: 0
+Result: PASSED
+
+3. MISSING VALUE TEST
+Missing amount values: 1
+Result: PASSED
+
+4. DUPLICATE KEY TEST
+Duplicate event IDs: 1
+Result: PASSED
+
+5. EMPTY INPUT TEST
+Input records: 0
+Empty input detected
+Result: PASSED

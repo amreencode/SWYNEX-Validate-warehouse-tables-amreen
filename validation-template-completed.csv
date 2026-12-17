@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Warehouse data should load successfully with no missing values or duplicate keys.,161 rows validated; 0 missing values; 0 duplicate event_id; 0 duplicate order_id.,PASS,"Normal warehouse validation output: 161 rows, total amount 84053."
+T02,Missing or empty input,Empty input should be detected and reported.,Empty input was detected successfully.,PASS,Empty input test output: empty input detected.
+T03,Constraint violation,Duplicate event_id should be detected as a constraint violation.,1 duplicate event_id was detected successfully in the test copy.,PASS,Duplicate key test output: 1 duplicate event_id detected.

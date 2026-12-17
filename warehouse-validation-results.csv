@@ -1,0 +1,6 @@
+test_case,expected_result,observed_result,status
+Normal Warehouse Validation,No duplicate event/order keys and no missing values,161 rows; 0 duplicate event IDs; 0 duplicate order IDs; 0 missing values,PASSED
+Incremental Replay Test,Second replay should not change row count or amount,"First replay: 161 rows, amount 84053; second replay: 161 rows, amount 84053",PASSED
+Missing Value Test,Inserted missing amount should be detected,1 missing amount detected,PASSED
+Duplicate Key Test,Inserted duplicate event ID should be detected,1 duplicate event ID detected,PASSED
+Empty Input Test,Empty input should be detected,0 rows; empty input detected: True,PASSED
